@@ -41,6 +41,6 @@
     "jest": "^30.5.2",
     "commit-and-tag-version": "^13.0.0",
     "ts-jest": "^29.4.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
